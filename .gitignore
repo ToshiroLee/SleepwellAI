@@ -1,0 +1,144 @@
+# SleepWell AI - .gitignore
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# Next.js build output
+.next
+
+# Nuxt.js build output
+.nuxt
+
+# Vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# Build directories
+dist/
+build/
+
+# Temporary folders
+tmp/
+temp/
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# Sass cache
+.sass-cache/
+
+# CSS source maps
+*.css.map
+
+# JavaScript source maps
+*.js.map
+
+# TypeScript
+*.tsbuildinfo
+
+# Live Server settings
+.vscode/settings.json
+
+# Webpack bundles
+webpack-stats.json
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Configuration files with sensitive data
+config/local.json
+config/production.json
+
+# API keys and sensitive configuration
+secrets.json
+.secrets
+
+# Testing
+coverage/
+.coverage/
+test-results/
+screenshots/
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Application specific
+chat-exports/
+user-data/
+analytics/
