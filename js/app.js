@@ -5,7 +5,7 @@
 
 class SleepWellAI {
     constructor() {
-        this.n8nWebhookURL = 'https://your-n8n-instance.com/webhook/sleepwell-ai'; // Update with actual n8n webhook URL
+        this.n8nWebhookURL = 'https://n8ngc.codeblazar.org/webhook/fe416783-959e-4e0a-949f-35875994637e/chat'; // Your n8n chatbot webhook endpoint
         this.chatMessages = [];
         this.isTyping = false;
         this.currentTheme = localStorage.getItem('theme') || 'light';
@@ -236,14 +236,8 @@ class SleepWellAI {
                     'Content-Type': 'application/json',
                 },
                 body: JSON.stringify({
-                    message: message,
-                    userId: this.getUserId(),
-                    timestamp: new Date().toISOString(),
-                    context: {
-                        theme: this.currentTheme,
-                        userAgent: navigator.userAgent,
-                        timezone: Intl.DateTimeFormat().resolvedOptions().timeZone
-                    }
+                    chatInput: message,
+                    sessionId: this.getUserId()
                 })
             });
 
@@ -257,7 +251,7 @@ class SleepWellAI {
             this.hideTypingIndicator();
             
             // Add AI response to chat
-            const aiMessage = data.response || data.message || "I'm here to help with your sleep wellness. How can I assist you today?";
+            const aiMessage = data.output || data.response || data.text || "I'm here to help with your sleep wellness. How can I assist you today?";
             this.addMessageToChat(aiMessage, 'bot');
             
         } catch (error) {
